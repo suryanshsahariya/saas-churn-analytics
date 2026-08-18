@@ -1,0 +1,9 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+*.pyc
+.DS_Store
+
+# Uncomment if the raw data is large / you don't want it in git history:
+# data/raw/
