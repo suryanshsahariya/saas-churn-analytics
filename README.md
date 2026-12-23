@@ -181,50 +181,50 @@ saas-churn-analytics/
 ├── images/
 │
 ├── notebooks/
-│   ├── 01_data_understanding
-│   ├── 02_data_cleaning
-│   ├── 03_sql_database_setup
-│   └── 04_exploratory_data_analysis
+│   ├── 01_data_understanding.ipynb
+│   ├── 02_data_cleaning.ipynb
+│   ├── 03_sql_database_setup.ipynb
+│   └── 04_exploratory_data_analysis.ipynb
 │
 ├── sql/
 │   ├── business_analysis.sql
-│   └── saas_churn
+│   └── saas_churn.db
 │
 ├── README.md
 ├── requirements.txt
 └── .gitignore
+```
 
 ## Running the project
-Create a Python environment:
+
+Create a Python environment (Windows):
 
 ```bash
 python -m venv venv
 venv\Scripts\activate
 pip install -r requirements.txt
+```
 
-##Open the notebooks in Jupyter Notebook or VS Code and run them in order:
-01_data_understanding
-02_data_cleaning
-03_sql_database_setup
-04_exploratory_data_analysis
+Open the notebooks in Jupyter Notebook or VS Code and run them in order:
 
-##For the SQL analysis, open sql/saas_churn using a SQLite-compatible tool such as DB Browser for SQLite and run:
-sql/business_analysis.sql
+1. [Data understanding](notebooks/01_data_understanding.ipynb)
+2. [Data cleaning](notebooks/02_data_cleaning.ipynb)
+3. [SQLite database setup](notebooks/03_sql_database_setup.ipynb)
+4. [Exploratory data analysis](notebooks/04_exploratory_data_analysis.ipynb)
 
-##The Power BI report is available at:
-dashboard/SaaS_Churn_Retention_Analytics.pbix
+For the SQL analysis, open [`sql/saas_churn.db`](sql/saas_churn.db) in a SQLite-compatible tool, such as DB Browser for SQLite, and run [`sql/business_analysis.sql`](sql/business_analysis.sql).
 
-##The Excel workbook is available at:
-dashboard/saas_churn_analysis.xlsx
+- [Power BI report](dashboard/SaaS_Churn_Retention_Analytics.pbix)
+- [Excel workbook](dashboard/saas_churn_analysis.xlsx)
 
-##Workflow
+## Workflow
+
 Raw Data → Python → SQL → Excel → Power BI → Business Insights
-
 
 ## Dashboard Preview
 
-![Executive Overview](images/dashboard_overview.png)
+![Executive Overview](images/SaaS%20Customer%20Churn%20%26%20Retention%20Analytics.png)
 
-![Customer & Churn Analysis](images/customer_churn_analysis.png)
+![Customer & Churn Analysis](images/Customer%20%26%20Churn%20Analysis.png)
 
-![Revenue & Subscription Analysis](images/revenue_subscription_analysis.png)
+![Revenue & Subscription Analysis](images/Revenue%20%26%20Subscription%20Analysis.png)
